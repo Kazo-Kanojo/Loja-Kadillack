@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kadillac Veículos</title>
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+
+    <header>
+        <div id="titulo">
+            <h1>Kadillac Veículos</h1>
+        </div>
+        <nav>
+            <div id="logo">
+                <a href="index.html">
+                    <img src="src/assets/kadillacLogo.jpg" alt="logo Kadillac" id="logoImg">
+                </a>
+            </div>
+
+            <div class="dropdown">
+                <button type="button" class="botao" onclick="toggleDropdown('dropdownCadastrar')">Cadastro</button>
+                <div id="dropdownCadastrar" class="dropdown-content">
+                    <a href="#">Clientes</a>
+                    <a href="#">Veículos</a>
+                    <a href="#">Vendas</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button type="button" class="botao" onclick="toggleDropdown('dropdownConsultar')">Consulta</button>
+                <div id="dropdownConsultar" class="dropdown-content">
+                    <a href="#">Clientes</a>
+                    <a href="#">Veículos</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button type="button" class="botao" onclick="toggleDropdown('dropdownRelatorios')">Relatório</button>
+                <div id="dropdownRelatorios" class="dropdown-content">
+                    <a href="#">Vendas por período</a>
+                    <a href="#">Vendas por clientes</a>
+                    <a href="#">Contrato de vendas</a>
+                </div>
+            </div>
+
+            <div></div>
+        </nav>
+    </header>
+
+    <script src="src/js/script.js"></script>
+</body>
+</html>
